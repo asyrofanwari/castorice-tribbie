@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Top 10 Psychological Anime with Rankings</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #1e1e2f;
+      color: #ddd;
+    }
+
+    header {
+      background-color: #12121b;
+      color: #f0f0f5;
+      padding: 30px;
+      text-align: center;
+      border-bottom: 3px solid #4b4b72;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+      color: #cfd8dc;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 30px;
+    }
+
+    li {
+      background-color: #2c2c44;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+      cursor: move;
+      transition: transform 0.2s ease;
+    }
+
+    li.dragging {
+      opacity: 0.5;
+    }
+
+    .rank-number {
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: #e040fb;
+      min-width: 70px;
+      text-align: center;
+      user-select: none;
+      flex-shrink: 0;
+      text-shadow: 0 0 5px #e040fb;
+    }
+
+    .item-image {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+      box-shadow: 0 0 10px #b39ddb;
+    }
+
+    .item-details {
+      flex: 1;
+    }
+
+    .item-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0;
+      color: #ede7f6;
+    }
+
+    .item-description {
+      font-size: 1rem;
+      color: #b0bec5;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 768px) {
+      li {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+      }
+
+      .item-image {
+        width: 100%;
+        height: auto;
+      }
+
+      .item-title {
+        font-size: 1.4rem;
+        margin-top: 10px;
+      }
+
+      .rank-number {
+        font-size: 2rem;
+        min-width: auto;
+        text-align: left;
+        margin-bottom: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Top 10 Psychological Anime</h1>
+  </header>
+
+  <main>
+    <ul id="rankingList">
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/10/47347.jpg" alt="Death Note" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Death Note</h2>
+          <p class="item-description">A high school student gains a notebook that kills anyone whose name is written in it.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/9/9453.jpg" alt="Psycho-Pass" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Psycho-Pass</h2>
+          <p class="item-description">In a dystopian future, crime is prevented by measuring the likelihood of a person committing a crime.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/3/79302.jpg" alt="Paranoia Agent" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Paranoia Agent</h2>
+          <p class="item-description">Strange attacks by a mysterious boy cause paranoia and chaos in a city.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/4/19644.jpg" alt="Serial Experiments Lain" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Serial Experiments Lain</h2>
+          <p class="item-description">A girl explores a mysterious virtual network blurring reality and cyberspace.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/9/9455.jpg" alt="Monster" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Monster</h2>
+          <p class="item-description">A doctor pursues a dangerous serial killer he once saved.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/6/74499.jpg" alt="Perfect Blue" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Perfect Blue</h2>
+          <p class="item-description">A pop idol’s psychological breakdown after leaving her group to become an actress.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/12/13044.jpg" alt="Welcome to the NHK" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Welcome to the NHK</h2>
+          <p class="item-description">A hikikomori struggles with conspiracy theories and social anxiety.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/4/19394.jpg" alt="Erased" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Erased</h2>
+          <p class="item-description">A man travels back in time to prevent a tragedy from his childhood.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/5/57145.jpg" alt="The Tatami Galaxy" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">The Tatami Galaxy</h2>
+          <p class="item-description">A college student explores different parallel realities of his life choices.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/8/42377.jpg" alt="Kaiji: Ultimate Survivor" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Kaiji: Ultimate Survivor</h2>
+          <p class="item-description">A man takes high-stakes gambles in a psychological battle to pay off debts.</p>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <script>
+    const list = document.getElementById('rankingList');
+    let draggedItem = null;
+
+    function updateRanks() {
+      const items = list.querySelectorAll('li');
+      items.forEach((item, index) => {
+        item.querySelector('.rank-number').textContent = `#${index + 1}`;
+      });
+    }
+
+    list.querySelectorAll('li').forEach(item => {
+      item.addEventListener('dragstart', () => {
+        draggedItem = item;
+        item.classList.add('dragging');
+      });
+
+      item.addEventListener('dragend', () => {
+        draggedItem = null;
+        item.classList.remove('dragging');
+        updateRanks();
+      });
+    });
+
+    list.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      const draggingOver = e.target.closest('li');
+      if (!draggingOver || draggingOver === draggedItem) return;
+
+      const bounding = draggingOver.getBoundingClientRect();
+      const offset = bounding.y + bounding.height / 2;
+      if (e.clientY > offset) {
+        draggingOver.after(draggedItem);
+      } else {
+        draggingOver.before(draggedItem);
+      }
+    });
+
+    updateRanks();
+  </script>
+</body>
+</html>

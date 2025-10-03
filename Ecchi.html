@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Top 10 Ecchi Anime with Rankings</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #222;
+      color: #fff;
+      padding: 30px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 30px;
+    }
+
+    li {
+      background-color: #fff;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      cursor: move;
+      transition: transform 0.2s ease;
+    }
+
+    li.dragging {
+      opacity: 0.6;
+    }
+
+    .rank-number {
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: #E91E63;
+      min-width: 70px;
+      text-align: center;
+      user-select: none;
+      flex-shrink: 0;
+    }
+
+    .item-image {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+
+    .item-details {
+      flex: 1;
+    }
+
+    .item-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .item-description {
+      font-size: 1rem;
+      color: #666;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 768px) {
+      li {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+      }
+
+      .item-image {
+        width: 100%;
+        height: auto;
+      }
+
+      .item-title {
+        font-size: 1.4rem;
+        margin-top: 10px;
+      }
+
+      .rank-number {
+        font-size: 2rem;
+        min-width: auto;
+        text-align: left;
+        margin-bottom: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Top 10 Ecchi Anime</h1>
+  </header>
+
+  <main>
+    <ul id="rankingList">
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://upload.wikimedia.org/wikipedia/en/f/f6/High_School_DxD_Blu-ray_Vol_1.jpg" alt="High School DxD" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">High School DxD</h2>
+          <p class="item-description">A perverted high school student is killed by a girl on his first date, only to be revived by a devil and become her servant.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://upload.wikimedia.org/wikipedia/en/f/f0/To_Love-Ru_cover_volume_1.jpg" alt="To Love-Ru" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">To Love-Ru</h2>
+          <p class="item-description">A high school student gets entangled with an alien princess and various romantic and comedic situations.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://upload.wikimedia.org/wikipedia/en/e/e4/Prison_School_cover_volume_1.jpg" alt="Prison School" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Prison School</h2>
+          <p class="item-description">Five boys enroll in a previously all-girls school and face strict disciplinary actions.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://upload.wikimedia.org/wikipedia/en/4/4a/No_Game_No_Life_Anime_Cover.jpg" alt="No Game No Life" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">No Game No Life</h2>
+          <p class="item-description">A sibling pair is transported to a world where everything is decided by games, with a bit of fanservice along the way.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://upload.wikimedia.org/wikipedia/en/3/34/Date_A_Live_Anime_Cover.jpg" alt="Date A Live" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Date A Live</h2>
+          <p class="item-description">A boy must date and seal the powers of spirits who cause spatial quakes.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://upload.wikimedia.org/wikipedia/en/1/1d/Kiss_X_Sis_manga_volume_1.jpg" alt="Kiss x Sis" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Kiss x Sis</h2>
+          <p class="item-description">A comedy about a stepbrother and his twin stepsisters with a complicated relationship.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://upload.wikimedia.org/wikipedia/en/8/8e/Highschool_of_the_Dead_cover_volume_1.jpg" alt="Highschool of the Dead" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Highschool of the Dead</h2>
+          <p class="item-description">A group of high school students struggle to survive a zombie apocalypse with some ecchi moments.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://upload.wikimedia.org/wikipedia/en/9/92/Yamada_Tarou_Monogatari_Anime_DVD_cover.jpg" alt="Yamada Tarou Monogatari" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Yamada Tarou Monogatari</h2>
+          <p class="item-description">A humorous slice-of-life series with occasional ecchi comedy.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://upload.wikimedia.org/wikipedia/en/e/e7/Hajimete_no_Otaku-san.jpg" alt="Hajimete no Gal" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Hajimete no Gal</h2>
+          <p class="item-description">A boy hires a gal to be his girlfriend in order to fit in at school, with comedic ecchi situations.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://upload.wikimedia.org/wikipedia/en/f/f5/Bokusatsu_Tenshi_Dokuro-chan_cover.jpg" alt="Bokusatsu Tenshi Dokuro-chan" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Bokusatsu Tenshi Dokuro-chan</h2>
+          <p class="item-description">A dark comedy featuring a time-traveling angel with violent and ecchi tendencies.</p>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <script>
+    const list = document.getElementById('rankingList');
+    let draggedItem = null;
+
+    function updateRanks() {
+      const items = list.querySelectorAll('li');
+      items.forEach((item, index) => {
+        item.querySelector('.rank-number').textContent = `#${index + 1}`;
+      });
+    }
+
+    list.querySelectorAll('li').forEach(item => {
+      item.addEventListener('dragstart', () => {
+        draggedItem = item;
+        item.classList.add('dragging');
+      });
+
+      item.addEventListener('dragend', () => {
+        draggedItem = null;
+        item.classList.remove('dragging');
+        updateRanks();
+      });
+
+      item.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        const draggingOver = e.target.closest('li');
+        if (draggingOver && draggingOver !== draggedItem) {
+          const bounding = draggingOver.getBoundingClientRect();
+          const offset = bounding.y + bounding.height / 2;
+          if (e.clientY - offset > 0) {
+            draggingOver.after(draggedItem);
+          } else {
+            draggingOver.before(draggedItem);
+          }
+        }
+      });
+    });
+
+    updateRanks();
+  </script>
+</body>
+</html>

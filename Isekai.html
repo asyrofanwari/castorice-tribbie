@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Top 10 Isekai Anime with Rankings</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #e8eaf6;
+      color: #333;
+    }
+
+    header {
+      background-color: #5c6bc0;
+      color: #fff;
+      padding: 30px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 30px;
+    }
+
+    li {
+      background-color: #fff;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 4px 8px rgba(92, 107, 192, 0.2);
+      cursor: move;
+      transition: transform 0.2s ease;
+    }
+
+    li.dragging {
+      opacity: 0.6;
+    }
+
+    .rank-number {
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: #3949ab;
+      min-width: 70px;
+      text-align: center;
+      user-select: none;
+      flex-shrink: 0;
+    }
+
+    .item-image {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+      box-shadow: 0 0 8px rgba(57, 73, 171, 0.4);
+    }
+
+    .item-details {
+      flex: 1;
+    }
+
+    .item-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0;
+      color: #283593;
+    }
+
+    .item-description {
+      font-size: 1rem;
+      color: #555;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 768px) {
+      li {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+      }
+
+      .item-image {
+        width: 100%;
+        height: auto;
+      }
+
+      .item-title {
+        font-size: 1.4rem;
+        margin-top: 10px;
+      }
+
+      .rank-number {
+        font-size: 2rem;
+        min-width: auto;
+        text-align: left;
+        margin-bottom: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Top 10 Isekai Anime</h1>
+  </header>
+
+  <main>
+    <ul id="rankingList">
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/10/78745.jpg" alt="Re:Zero − Starting Life in Another World" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Re:Zero − Starting Life in Another World</h2>
+          <p class="item-description">A young man is transported to another world and discovers he has the power to rewind time after dying.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/11/75274.jpg" alt="Sword Art Online" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Sword Art Online</h2>
+          <p class="item-description">Players trapped in a VRMMORPG must clear the game to escape, or die in real life.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/8/83930.jpg" alt="That Time I Got Reincarnated as a Slime" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">That Time I Got Reincarnated as a Slime</h2>
+          <p class="item-description">A man is reincarnated in a fantasy world as a powerful slime monster.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/11/79414.jpg" alt="No Game No Life" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">No Game No Life</h2>
+          <p class="item-description">Siblings transported to a world where everything is decided by games.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/3/78777.jpg" alt="The Rising of the Shield Hero" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">The Rising of the Shield Hero</h2>
+          <p class="item-description">A man summoned as a hero faces betrayal and must fight to protect the world.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/12/75792.jpg" alt="Overlord" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Overlord</h2>
+          <p class="item-description">A player trapped in a game world becomes an all-powerful skeletal overlord.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/3/88380.jpg" alt="Log Horizon" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Log Horizon</h2>
+          <p class="item-description">Thousands of players get trapped inside a MMORPG and must adapt to survive.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/13/75605.jpg" alt="Konosuba: God's Blessing on This Wonderful World!" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Konosuba: God's Blessing on This Wonderful World!</h2>
+          <p class="item-description">A boy dies and is reincarnated into a fantasy world with a dysfunctional party.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/7/76015.jpg" alt="Saga of Tanya the Evil" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Saga of Tanya the Evil</h2>
+          <p class="item-description">A salaryman reincarnated as a magical soldier in an alternate war-torn world.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/13/13586.jpg" alt="The Devil is a Part-Timer!" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">The Devil is a Part-Timer!</h2>
+          <p class="item-description">A demon lord is transported to modern Tokyo and forced to work a part-time job.</p>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <script>
+    const list = document.getElementById('rankingList');
+    let draggedItem = null;
+
+    function updateRanks() {
+      const items = list.querySelectorAll('li');
+      items.forEach((item, index) => {
+        item.querySelector('.rank-number').textContent = `#${index + 1}`;
+      });
+    }
+
+    list.querySelectorAll('li').forEach(item => {
+      item.addEventListener('dragstart', () => {
+        draggedItem = item;
+        item.classList.add('dragging');
+      });
+
+      item.addEventListener('dragend', () => {
+        draggedItem = null;
+        item.classList.remove('dragging');
+        updateRanks();
+      });
+    });
+
+    list.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      const draggingOver = e.target.closest('li');
+      if (!draggingOver || draggingOver === draggedItem) return;
+
+      const bounding = draggingOver.getBoundingClientRect();
+      const offset = bounding.y + bounding.height / 2;
+      if (e.clientY > offset) {
+        draggingOver.after(draggedItem);
+      } else {
+        draggingOver.before(draggedItem);
+      }
+    });
+
+    updateRanks();
+  </script>
+</body>
+</html>

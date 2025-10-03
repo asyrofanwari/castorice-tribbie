@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Top 10 Comedy Anime with Rankings</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fff9e6;
+      color: #333;
+    }
+
+    header {
+      background-color: #f28c28;
+      color: #fff;
+      padding: 30px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 30px;
+    }
+
+    li {
+      background-color: #fff;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      cursor: move;
+      transition: transform 0.2s ease;
+    }
+
+    li.dragging {
+      opacity: 0.6;
+    }
+
+    .rank-number {
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: #f28c28;
+      min-width: 70px;
+      text-align: center;
+      user-select: none;
+      flex-shrink: 0;
+    }
+
+    .item-image {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+      box-shadow: 0 0 8px rgba(242, 140, 40, 0.3);
+    }
+
+    .item-details {
+      flex: 1;
+    }
+
+    .item-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .item-description {
+      font-size: 1rem;
+      color: #555;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 768px) {
+      li {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+      }
+
+      .item-image {
+        width: 100%;
+        height: auto;
+      }
+
+      .item-title {
+        font-size: 1.4rem;
+        margin-top: 10px;
+      }
+
+      .rank-number {
+        font-size: 2rem;
+        min-width: auto;
+        text-align: left;
+        margin-bottom: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Top 10 Comedy Anime</h1>
+  </header>
+
+  <main>
+    <ul id="rankingList">
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/7/84640.jpg" alt="Gintama" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Gintama</h2>
+          <p class="item-description">A hilarious blend of samurai action and outrageous comedy.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/12/79494.jpg" alt="Nichijou" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Nichijou</h2>
+          <p class="item-description">Everyday life taken to absurd, surreal heights.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/11/43863.jpg" alt="KonoSuba" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">KonoSuba</h2>
+          <p class="item-description">A parody of fantasy RPGs with a delightfully dysfunctional party.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/3/71835.jpg" alt="Daily Lives of High School Boys" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Daily Lives of High School Boys</h2>
+          <p class="item-description">Comedy about the antics of high school boys just living life.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/13/75909.jpg" alt="Saiki Kusuo no Psi-nan" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">The Disastrous Life of Saiki K.</h2>
+          <p class="item-description">A psychic tries to live a normal life despite his overwhelming powers.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/4/86996.jpg" alt="Haven't You Heard? I'm Sakamoto" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Haven't You Heard? I'm Sakamoto</h2>
+          <p class="item-description">The coolest high school student impresses everyone with his perfection.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/4/81900.jpg" alt="Grand Blue" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Grand Blue</h2>
+          <p class="item-description">College life and diving club chaos lead to nonstop laughs.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/5/69113.jpg" alt="The Devil is a Part-Timer!" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">The Devil is a Part-Timer!</h2>
+          <p class="item-description">A demon lord works at a fast-food joint in modern Tokyo.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/12/73545.jpg" alt="Saiki Kusuo no Psi-nan 2" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">The Disastrous Life of Saiki K. 2</h2>
+          <p class="item-description">More hilarious psychic misadventures of Saiki K.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/4/80501.jpg" alt="Azumanga Daioh" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Azumanga Daioh</h2>
+          <p class="item-description">Slice of life comedy about the quirky lives of high school girls.</p>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <script>
+    const list = document.getElementById('rankingList');
+    let draggedItem = null;
+
+    function updateRanks() {
+      const items = list.querySelectorAll('li');
+      items.forEach((item, index) => {
+        item.querySelector('.rank-number').textContent = `#${index + 1}`;
+      });
+    }
+
+    list.querySelectorAll('li').forEach(item => {
+      item.addEventListener('dragstart', () => {
+        draggedItem = item;
+        item.classList.add('dragging');
+      });
+
+      item.addEventListener('dragend', () => {
+        draggedItem = null;
+        item.classList.remove('dragging');
+        updateRanks();
+      });
+    });
+
+    list.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      const draggingOver = e.target.closest('li');
+      if (!draggingOver || draggingOver === draggedItem) return;
+
+      const bounding = draggingOver.getBoundingClientRect();
+      const offset = bounding.y + bounding.height / 2;
+      if (e.clientY > offset) {
+        draggingOver.after(draggedItem);
+      } else {
+        draggingOver.before(draggedItem);
+      }
+    });
+
+    updateRanks();
+  </script>
+</body>
+</html>

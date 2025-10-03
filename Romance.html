@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Top 10 Romance Anime with Rankings</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fff0f5;
+      color: #333;
+    }
+
+    header {
+      background-color: #d36ca0;
+      color: #fff;
+      padding: 30px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 30px;
+    }
+
+    li {
+      background-color: #fff;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 4px 8px rgba(211, 108, 160, 0.2);
+      cursor: move;
+      transition: transform 0.2s ease;
+    }
+
+    li.dragging {
+      opacity: 0.6;
+    }
+
+    .rank-number {
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: #d36ca0;
+      min-width: 70px;
+      text-align: center;
+      user-select: none;
+      flex-shrink: 0;
+    }
+
+    .item-image {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+      box-shadow: 0 0 8px rgba(211, 108, 160, 0.4);
+    }
+
+    .item-details {
+      flex: 1;
+    }
+
+    .item-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0;
+      color: #b0457b;
+    }
+
+    .item-description {
+      font-size: 1rem;
+      color: #666;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 768px) {
+      li {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+      }
+
+      .item-image {
+        width: 100%;
+        height: auto;
+      }
+
+      .item-title {
+        font-size: 1.4rem;
+        margin-top: 10px;
+      }
+
+      .rank-number {
+        font-size: 2rem;
+        min-width: auto;
+        text-align: left;
+        margin-bottom: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Top 10 Romance Anime</h1>
+  </header>
+
+  <main>
+    <ul id="rankingList">
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/9/9453.jpg" alt="Toradora!" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Toradora!</h2>
+          <p class="item-description">Two high schoolers with opposite personalities team up to help each other confess their love.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/5/79597.jpg" alt="Your Lie in April" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Your Lie in April</h2>
+          <p class="item-description">A piano prodigy rediscovers his passion and love through a free-spirited violinist.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/12/74413.jpg" alt="Clannad" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Clannad</h2>
+          <p class="item-description">A heartfelt story of family, friendship, and first love.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/10/75815.jpg" alt="Fruits Basket (2019)" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Fruits Basket (2019)</h2>
+          <p class="item-description">A girl discovers the mysterious secret of the Sohma family and their Zodiac curse.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/3/73237.jpg" alt="Kaguya-sama: Love is War" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Kaguya-sama: Love is War</h2>
+          <p class="item-description">Two geniuses engage in a battle of wits to make the other confess first.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/3/65507.jpg" alt="My Little Monster" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">My Little Monster</h2>
+          <p class="item-description">An unlikely friendship blossoms into something more between a studious girl and a troublemaker boy.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/3/72640.jpg" alt="Lovely★Complex" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Lovely★Complex</h2>
+          <p class="item-description">A tall girl and a short boy navigate love and insecurities together.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/8/72571.jpg" alt="Nisekoi" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Nisekoi</h2>
+          <p class="item-description">A fake relationship between heirs of rival gangs turns complicated.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/13/75801.jpg" alt="Orange" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Orange</h2>
+          <p class="item-description">A girl receives letters from her future self to save a friend’s life and love.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/5/72025.jpg" alt="Anohana" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Anohana: The Flower We Saw That Day</h2>
+          <p class="item-description">Friends reunite to cope with loss and rediscover bonds of love and friendship.</p>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <script>
+    const list = document.getElementById('rankingList');
+    let draggedItem = null;
+
+    function updateRanks() {
+      const items = list.querySelectorAll('li');
+      items.forEach((item, index) => {
+        item.querySelector('.rank-number').textContent = `#${index + 1}`;
+      });
+    }
+
+    list.querySelectorAll('li').forEach(item => {
+      item.addEventListener('dragstart', () => {
+        draggedItem = item;
+        item.classList.add('dragging');
+      });
+
+      item.addEventListener('dragend', () => {
+        draggedItem = null;
+        item.classList.remove('dragging');
+        updateRanks();
+      });
+    });
+
+    list.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      const draggingOver = e.target.closest('li');
+      if (!draggingOver || draggingOver === draggedItem) return;
+
+      const bounding = draggingOver.getBoundingClientRect();
+      const offset = bounding.y + bounding.height / 2;
+      if (e.clientY > offset) {
+        draggingOver.after(draggedItem);
+      } else {
+        draggingOver.before(draggedItem);
+      }
+    });
+
+    updateRanks();
+  </script>
+</body>
+</html>

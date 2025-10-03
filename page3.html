@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Yuki's Anime Reviews</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #e7e6e5, #ed97ad);
+      padding: 2rem;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #d35400;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card a {
+      display: block;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+      pointer-events: none; /* prevent image from blocking hover on parent */
+    }
+
+    .info {
+      position: absolute;
+      bottom: 0;
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      width: 100%;
+      padding: 1rem;
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+      pointer-events: auto; /* allow clicks */
+    }
+
+    .card:hover .info {
+      transform: translateY(0);
+    }
+
+    .info h3 {
+      margin-bottom: 0.3rem;
+      font-size: 1.2rem;
+    }
+
+    .info p {
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎬 Yuki's Favorite Anime & Reviews</h1>
+    <p>I've watched hundreds upon hundreds of animes since I was a kid, now I'll tell you how I feel about them in a review format!</p>
+  </header>
+
+  <section class="gallery" id="foodGallery">
+    <!-- Anime cards will be injected here -->
+  </section>
+
+  <script>
+    // Anime data: image, title, review, and local link to pages on your site
+    const foodData = [
+      {
+        name: "Shounen",
+        img: "MHA_Logo.jpg",
+        review: "A genre that primarily targeted at a young male audience, fun for beginners.",
+        link: "shounen.html"
+      },
+      {
+        name: "Slice of Life",
+        img: "Nichijou.jpg",
+        review: "A genre that focuses on everyday experiences and ordinary moments in characters' lives, perfect for chilling.",
+        link: "sliceoflife.html"
+      },
+      {
+        name: "Comedy",
+        img: "Saiki_K.jpg",
+        review: "A genre that is primarily intended to entertain and amuse the audience through humor, perfect if ya need a few laughs!",
+        link: "comedy.html"
+      },
+      {
+        name: "Romance",
+        img: "Horimiya.jpg",
+        review: "If you really want to torture yourself...",
+        link: "romance.html"
+      },
+      {
+        name: "Isekai",
+        img: "Re_Zero.jpg",
+        review: "Ah yes, isekai. Don't you hate it when you're hit by a truck and then reborn into another world?",
+        link: "isekai.html"
+      },
+      {
+        name: "Psychological",
+        img: "Parasyte.jpg",
+        review: "A genre that explores the inner workings of the mind, often focusing on mental states, emotional instability, and human behavior under pressure. Very fun if you're searching for a thrill.",
+        link: "psychological.html"
+      },
+      {
+        name: "Mystery",
+        img: "Monster.jpg",
+        review: "The mystery genre is a type of storytelling focused on solving a puzzle, crime, or unknown event, usually involving a sense of suspense, curiosity, and revelation. Are you a thinker? you'll love this then!",
+        link: "mystery.html"
+      },
+      {
+        name: "Ecchi",
+        img: "HighschoolDxD.jpg",
+        review: "Well if you insist... just don't watch it near your family lol."
+        ,link: "ecchi.html"
+      }
+    ];
+
+    // Inject anime cards into gallery
+    const gallery = document.getElementById('foodGallery');
+
+    foodData.forEach(food => {
+      const card = document.createElement('div');
+      card.className = 'card';
+
+      card.innerHTML = `
+        <a href="${food.link || '#'}">
+          <img src="${food.img}" alt="${food.name}">
+          <div class="info">
+            <h3>${food.name}</h3>
+            <p>${food.review}</p>
+          </div>
+        </a>
+      `;
+
+      gallery.appendChild(card);
+    });
+  </script>
+
+</body>
+</html>

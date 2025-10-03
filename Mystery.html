@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Top 10 Mystery Anime with Rankings</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #121212;
+      color: #e0e0e0;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      color: #d1c4e9;
+      padding: 30px;
+      text-align: center;
+      border-bottom: 3px solid #7e57c2;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+      color: #ce93d8;
+      text-shadow: 0 0 8px #7e57c2;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 30px;
+    }
+
+    li {
+      background-color: #292929;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.8);
+      cursor: move;
+      transition: transform 0.2s ease;
+    }
+
+    li.dragging {
+      opacity: 0.5;
+    }
+
+    .rank-number {
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: #9575cd;
+      min-width: 70px;
+      text-align: center;
+      user-select: none;
+      flex-shrink: 0;
+      text-shadow: 0 0 5px #9575cd;
+    }
+
+    .item-image {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+      box-shadow: 0 0 10px #b39ddb;
+    }
+
+    .item-details {
+      flex: 1;
+    }
+
+    .item-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0;
+      color: #e1bee7;
+    }
+
+    .item-description {
+      font-size: 1rem;
+      color: #bdbdbd;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 768px) {
+      li {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+      }
+
+      .item-image {
+        width: 100%;
+        height: auto;
+      }
+
+      .item-title {
+        font-size: 1.4rem;
+        margin-top: 10px;
+      }
+
+      .rank-number {
+        font-size: 2rem;
+        min-width: auto;
+        text-align: left;
+        margin-bottom: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Top 10 Mystery Anime</h1>
+  </header>
+
+  <main>
+    <ul id="rankingList">
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/13/17405.jpg" alt="Steins;Gate" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Steins;Gate</h2>
+          <p class="item-description">A group of friends discover time travel and face consequences altering the future.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/11/22060.jpg" alt="Hyouka" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Hyouka</h2>
+          <p class="item-description">A high school club solves everyday mysteries and uncovers secrets.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/7/24320.jpg" alt="The Promised Neverland" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">The Promised Neverland</h2>
+          <p class="item-description">Children in an orphanage uncover a terrifying secret and plot their escape.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/12/74991.jpg" alt="Erased" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Erased</h2>
+          <p class="item-description">A man travels back in time to solve a kidnapping mystery and save lives.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/4/12185.jpg" alt="Another" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Another</h2>
+          <p class="item-description">A cursed classroom experiences a series of gruesome deaths and mysteries.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/11/76096.jpg" alt="Ghost Hunt" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Ghost Hunt</h2>
+          <p class="item-description">A team investigates paranormal events and uncovers dark secrets.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/5/42718.jpg" alt="Paranoia Agent" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Paranoia Agent</h2>
+          <p class="item-description">Strange attacks by a mysterious figure cause paranoia and chaos in the city.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/8/74716.jpg" alt="Mushishi" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Mushishi</h2>
+          <p class="item-description">A wanderer studies mysterious creatures called Mushi and solves related mysteries.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/7/12710.jpg" alt="Zankyou no Terror" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Terror in Resonance</h2>
+          <p class="item-description">Two teenage terrorists expose a dark conspiracy in Tokyo.</p>
+        </div>
+      </li>
+      <li draggable="true">
+        <span class="rank-number"></span>
+        <img src="https://cdn.myanimelist.net/images/anime/11/77377.jpg" alt="Death Parade" class="item-image" />
+        <div class="item-details">
+          <h2 class="item-title">Death Parade</h2>
+          <p class="item-description">Deceased souls face judgment through intense psychological games.</p>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <script>
+    const list = document.getElementById('rankingList');
+    let draggedItem = null;
+
+    function updateRanks() {
+      const items = list.querySelectorAll('li');
+      items.forEach((item, index) => {
+        item.querySelector('.rank-number').textContent = `#${index + 1}`;
+      });
+    }
+
+    list.querySelectorAll('li').forEach(item => {
+      item.addEventListener('dragstart', () => {
+        draggedItem = item;
+        item.classList.add('dragging');
+      });
+
+      item.addEventListener('dragend', () => {
+        draggedItem = null;
+        item.classList.remove('dragging');
+        updateRanks();
+      });
+    });
+
+    list.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      const draggingOver = e.target.closest('li');
+      if (!draggingOver || draggingOver === draggedItem) return;
+
+      const bounding = draggingOver.getBoundingClientRect();
+      const offset = bounding.y + bounding.height / 2;
+      if (e.clientY > offset) {
+        draggingOver.after(draggedItem);
+      } else {
+        draggingOver.before(draggedItem);
+      }
+    });
+
+    updateRanks();
+  </script>
+</body>
+</html>

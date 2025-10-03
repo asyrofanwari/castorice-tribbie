@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>日本の歴史 - Japanese History</title>
+  <style>
+    /* Reset & basics */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: url('EDO_PERIOD.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #2c3e50;
+      padding: 2rem;
+      position: relative;
+      overflow-x: hidden;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+
+    header {
+      background: #ffffff;
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+      margin-bottom: 2rem;
+      border: 3px solid #b03a2e;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-family: 'Georgia', serif;
+      color: #b03a2e;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #555;
+      margin-top: 0.5rem;
+    }
+
+    .era {
+      background: #ffffff;
+      border-left: 5px solid #b03a2e;
+      margin-bottom: 1.5rem;
+      padding: 1.5rem;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .era h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+      position: relative;
+    }
+
+    .era-content {
+      display: none;
+      margin-top: 0.5rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .era.active .era-content {
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 4rem;
+      font-size: 0.9rem;
+      color: #fff;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    /* Sakura petals animation */
+    .petal {
+      position: fixed;
+      top: -50px;
+      width: 20px;
+      height: 20px;
+      background: url('https://i.imgur.com/fiqfVNi.png') no-repeat center;
+      background-size: contain;
+      pointer-events: none;
+      opacity: 0.8;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .era h2 {
+        font-size: 1.2rem;
+      }
+
+      body {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sound element -->
+  <audio id="entrySound" src="koto-sound.mp3" preload="auto"></audio>
+
+  <header>
+    <h1>日本の歴史</h1>
+    <p>Explore the beautiful and dramatic history of Japan</p>
+  </header>
+
+  <section class="era">
+    <h2>🌸 Nara Period (710–794)</h2>
+    <div class="era-content">
+      <p>This period marked the first permanent capital of Japan in Nara. It was heavily influenced by Chinese culture, and Buddhism flourished under state patronage.</p>
+    </div>
+  </section>
+
+  <section class="era">
+    <h2>🎎 Heian Period (794–1185)</h2>
+    <div class="era-content">
+      <p>Known for its courtly culture and aesthetics, the Heian era gave birth to iconic Japanese literature such as <em>The Tale of Genji</em>. The imperial court thrived in Kyoto.</p>
+    </div>
+  </section>
+
+  <section class="era">
+    <h2>⚔️ Sengoku Period (1467–1600)</h2>
+    <div class="era-content">
+      <p>A period of civil war and social upheaval where samurai clans fought for power. It ended with the unification of Japan under Tokugawa Ieyasu.</p>
+    </div>
+  </section>
+
+  <section class="era">
+    <h2>🏯 Edo Period (1603–1868)</h2>
+    <div class="era-content">
+      <p>Japan closed its borders during this peaceful time under the Tokugawa shogunate. Art, theater, and architecture flourished — especially in Edo (modern-day Tokyo).</p>
+    </div>
+  </section>
+
+  <section class="era">
+    <h2>🛡️ Meiji Restoration (1868–1912)</h2>
+    <div class="era-content">
+      <p>This era marked Japan's rapid modernization and industrialization. The samurai class was abolished, and Japan began competing globally as a modern power.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Yuki's History Corner | Designed with Japanese soul 🇯🇵</p>
+  </footer>
+
+  <script>
+    // Toggle section visibility on click
+    document.querySelectorAll('.era').forEach(section => {
+      section.addEventListener('click', () => {
+        section.classList.toggle('active');
+      });
+    });
+
+    // Sakura petal animation
+    function createPetal() {
+      const petal = document.createElement('div');
+      petal.classList.add('petal');
+      petal.style.left = Math.random() * window.innerWidth + 'px';
+      petal.style.animationDuration = (5 + Math.random() * 5) + 's';
+      petal.style.opacity = Math.random();
+      document.body.appendChild(petal);
+
+      setTimeout(() => {
+        petal.remove();
+      }, 10000);
+    }
+
+    setInterval(createPetal, 500);
+
+    // Play entry sound once page fully loads
+    window.addEventListener('load', () => {
+      const sound = document.getElementById('entrySound');
+      if (sound) {
+        sound.play().catch(err => {
+          console.warn('Autoplay blocked by browser:', err);
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
